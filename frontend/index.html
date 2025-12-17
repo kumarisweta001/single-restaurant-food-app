@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Solo Spice Kitchen</title>
+  <link rel="stylesheet" href="assets/theme.css">
+</head>
+<body>
+<header class="container">
+  <div class="brand">
+    <img src="assets/logo.svg" alt="Logo" class="logo"/>
+    <div>
+      <h1 id="restaurant-name">Solo Spice Kitchen</h1>
+      <p class="muted">123 Main Street • +91 98765 43210</p>
+    </div>
+  </div>
+  <div class="cart-summary">
+    <button id="view-cart" class="btn">Cart (<span id="cart-count">0</span>)</button>
+  </div>
+</header>
+
+<main class="container">
+  <div id="menu"></div>
+</main>
+
+<div id="cart-drawer" class="drawer hidden">
+  <div class="drawer-content">
+    <div class="drawer-header">
+      <h2>Your order</h2>
+      <button id="close-drawer" class="icon-btn" aria-label="Close">✕</button>
+    </div>
+    <div id="cart-items"></div>
+    <div class="totals">
+      <div>Subtotal</div><div id="subtotal">₹0</div>
+      <div>Delivery</div><div id="delivery">₹30</div>
+      <div class="grand">Total</div><div id="grand" class="grand">₹0</div>
+    </div>
+    <form id="checkout-form" class="form">
+      <input name="name" placeholder="Your name" required>
+      <input name="phone" placeholder="Phone" required>
+      <textarea name="address" placeholder="Delivery address" required></textarea>
+      <button class="btn primary" type="submit">Place order</button>
+    </form>
+    <div id="order-status" class="status hidden"></div>
+  </div>
+</div>
+
+<footer class="container footer">
+  <small>© <span id="year"></span> Solo Spice Kitchen • Built for a single restaurant flow</small>
+</footer>
+
+<script>window.BACKEND_URL = "http://localhost:4000";</script>
+<script src="app.js"></script>
+</body>
+</html>

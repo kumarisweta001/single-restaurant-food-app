@@ -1,0 +1,94 @@
+{
+  "restaurant": {
+    "name": "Solo Spice Kitchen",
+    "address": "123 Main Street",
+    "phone": "+91 98765 43210",
+    "currency": "₹"
+  },
+  "categories": [
+    {
+      "name": "Starters",
+      "items": [
+        {
+          "id": "samosa",
+          "name": "Crispy Samosa",
+          "price": 49,
+          "desc": "Potato & peas, fried",
+          "veg": true,
+          "image": "assets/samosa.jpg"
+        },
+        {
+          "id": "tikka",
+          "name": "Paneer Tikka",
+          "price": 179,
+          "desc": "Smoky, marinated",
+          "veg": true,
+          "image": "assets/paneer.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Mains",
+      "items": [
+        {
+          "id": "butter-chicken",
+          "name": "Butter Chicken",
+          "price": 299,
+          "desc": "Creamy tomato gravy",
+          "veg": false,
+          "image": "assets/butter-chicken.jpg"
+        },
+        {
+          "id": "dal-makhani",
+          "name": "Dal Makhani",
+          "price": 229,
+          "desc": "Slow-cooked black lentils",
+          "veg": true,
+          "image": "assets/dal.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Breads & Rice",
+      "items": [
+        {
+          "id": "naan",
+          "name": "Butter Naan",
+          "price": 39,
+          "desc": "Soft tandoor bread",
+          "veg": true,
+          "image": "assets/naan.jpg"
+        },
+        {
+          "id": "jeera-rice",
+          "name": "Jeera Rice",
+          "price": 129,
+          "desc": "Fragrant cumin rice",
+          "veg": true,
+          "image": "assets/rice.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Desserts & Drinks",
+      "items": [
+        {
+          "id": "gulab-jamun",
+          "name": "Gulab Jamun",
+          "price": 99,
+          "desc": "Warm sugar syrup",
+          "veg": true,
+          "image": "assets/gj.jpg"
+        },
+        {
+          "id": "masala-chai",
+          "name": "Masala Chai",
+          "price": 49,
+          "desc": "Spiced tea",
+          "veg": true,
+          "image": "assets/chai.jpg"
+        }
+      ]
+    }
+  ]
+}

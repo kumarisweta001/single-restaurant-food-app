@@ -1,0 +1,37 @@
+/* Minimal, mobile-first styling */
+:root{
+  --bg:#0f1115;--card:#161a22;--muted:#a0a7b4;--brand:#22c55e;--text:#e5e7eb;--accent:#f59e0b;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial}
+.container{max-width:980px;margin:0 auto;padding:16px}
+header{display:flex;align-items:center;justify-content:space-between}
+.brand{display:flex;gap:12px;align-items:center}
+.logo{width:48px;height:48px}
+.muted{color:var(--muted);margin:0}
+.btn{background:#222a35;border:1px solid #2b3341;border-radius:14px;padding:10px 14px;color:var(--text);cursor:pointer}
+.btn.primary{background:var(--brand);color:#0a0a0a;border:none}
+.btn:active{transform:translateY(1px)}
+.icon-btn{background:transparent;border:none;color:var(--text);font-size:20px;cursor:pointer}
+.card{background:var(--card);border:1px solid #222839;border-radius:18px;padding:16px;margin-bottom:16px}
+.grid{display:grid;grid-template-columns:1fr;gap:12px}
+@media(min-width:700px){.grid{grid-template-columns:1fr 1fr}}
+.item{display:flex;gap:12px;align-items:center}
+.item img{width:84px;height:84px;border-radius:12px;object-fit:cover;border:1px solid #2b3341}
+.item-info{flex:1}
+.price{font-weight:700}
+.badge{display:inline-block;padding:2px 8px;border:1px solid #32405a;border-radius:999px;color:var(--muted);font-size:12px}
+.drawer{position:fixed;inset:0;background:rgba(0,0,0,.6);display:flex;justify-content:flex-end}
+.drawer.hidden{display:none}
+.drawer-content{width:min(520px,100%);height:100%;background:var(--card);border-left:1px solid #222839;padding:16px;display:flex;flex-direction:column;gap:12px}
+.drawer-header{display:flex;justify-content:space-between;align-items:center}
+.cart-line{display:grid;grid-template-columns:48px 1fr auto auto;gap:10px;align-items:center;padding:8px 0;border-bottom:1px solid #222839}
+.cart-line img{width:48px;height:48px;border-radius:8px;object-fit:cover;border:1px solid #2b3341}
+.qty{display:flex;gap:8px;align-items:center}
+.qty button{width:28px;height:28px;border-radius:8px;border:1px solid #2b3341;background:#1b2230;color:#e5e7eb}
+.totals{display:grid;grid-template-columns:1fr auto;gap:6px;border-top:1px dashed #2b3341;padding-top:8px}
+.grand{font-weight:800}
+.form{display:flex;flex-direction:column;gap:8px}
+.form input,.form textarea{background:#0f1320;border:1px solid #2b3341;border-radius:12px;color:#e5e7eb;padding:10px}
+.status{padding:10px;border-radius:10px;background:#0f1320;border:1px solid #2b3341}
+.footer{color:var(--muted);text-align:center}
